@@ -1,3 +1,3 @@
 Welcome to the dojo_rules wiki!
 
-[deadlyvipers](https://github.com/deadlyvipers)
+Linking back to [deadlyvipers](https://github.com/deadlyvipers)
